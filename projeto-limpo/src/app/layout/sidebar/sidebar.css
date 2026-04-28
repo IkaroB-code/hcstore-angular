@@ -1,0 +1,75 @@
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background: #000;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* LOGO */
+/* LOGO */
+.logo {
+  display: flex;
+  justify-content: center; /* 🔥 centraliza horizontal */
+  align-items: center;
+  gap: 6px;
+  margin: 40px 0;
+
+  font-size: 28px;
+  font-weight: bold;
+
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.hc {
+  color: white;
+}
+
+.store {
+  color: #25df14;
+  margin-left: 5px;
+}
+
+/* MENU */
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 0 25px;
+}
+
+/* LINKS */
+nav a {
+  display: flex;
+  align-items: center;
+
+  color: white; /* 🔥 agora branco */
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+
+  padding: 12px 15px;
+  border-radius: 10px;
+
+  transition: all 0.2s ease;
+}
+
+/* HOVER */
+nav a:hover {
+  background: #1a1a1a;
+}
+
+/* ATIVO */
+nav a.active {
+  background: #25df14;
+  color: black;
+
+  justify-content: center; /* 🔥 centraliza texto no botão */
+}
